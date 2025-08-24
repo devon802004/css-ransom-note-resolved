@@ -1,0 +1,852 @@
+@import url('https://fonts.googleapis.com/css2?family=Piazzolla&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ceviche+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Raleway+Dots&display=swap');
+
+/* - [ ] There are 3 Google Fonts connected to the project. Find and connect 3 more random fonts from Google fonts. */
+
+
+
+/* font-family: "Bitcount Prop Single", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Grid+Double:wght@100..900&family=Bitcount+Prop+Single:wght@100..900&family=Bungee+Tint&family=Climate+Crisis&family=Fascinate&family=Goldman:wght@400;700&family=Michroma&family=Micro+5+Charted&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Share+Tech&family=Special+Gothic+Expanded+One&display=swap');
+
+
+
+/* font-family: "Bitcount Grid Double", system-ui; */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Grid+Double:wght@100..900&family=Bitcount+Prop+Single:wght@100..900&family=Bungee+Tint&family=Climate+Crisis&family=Fascinate&family=Goldman:wght@400;700&family=Michroma&family=Micro+5+Charted&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Share+Tech&family=Special+Gothic+Expanded+One&display=swap');
+
+/*  font-family: "Micro 5 Charted", sans-serif; */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bitcount+Grid+Double:wght@100..900&family=Bitcount+Prop+Single:wght@100..900&family=Bungee+Tint&family=Climate+Crisis&family=Fascinate&family=Goldman:wght@400;700&family=Michroma&family=Micro+5+Charted&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Share+Tech&family=Special+Gothic+Expanded+One&display=swap');
+
+
+.green-yellow-letter{
+  color: rgb(152, 182, 5);
+}
+.purple-letter{
+  color: hsl(271, 76%, 53%);
+}
+.red-letter{
+  color: hsl(0, 92%, 48%);}
+.orange-letter{
+  color: rgb(195, 147, 13);
+}
+
+.blue-letter{
+  color: hsl(194, 95%, 16%);
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body,
+html {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  padding: 100px;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 20px;
+  background-color: #282a56;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 90px;
+  flex-wrap: wrap;
+}
+
+.word {
+  max-width: max-content;
+  display: flex;
+  gap: 20px;
+}
+
+.word > span {
+  position: relative;
+  padding: 20px 30px;
+  width: max-content;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 90px;
+  max-height: 90px;
+  /* border: 6px solid grey; */
+  border-radius: 30%;
+  box-shadow: 0 0 10px 10px rgba(145, 139, 139, 0.2);
+  transition: all 0.8s ease-in-out;
+}
+
+/* Sample CSS for the WHY word */
+
+.whyWLetter {
+  font-size: 72px;
+  font-weight: bold;
+  color: aqua;
+  text-decoration: underline;
+  text-transform: uppercase;
+  font-family: 'Piazolla', sans-serif;
+}
+
+.whyHLetter {
+  font-size: 30px;
+  font-weight: bold;
+  color: darkgoldenrod;
+  text-decoration: overline;
+  text-transform: lowercase;
+  font-family: 'Ceviche One', sans-serif;
+}
+
+.whyYLetter {
+  font-size: 60px;
+  font-weight: normal;
+  color: coral;
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: 'Raleway Dots', sans-serif;
+}
+  
+  
+  /* DID word */
+  
+  .didDLetter {
+    font-size: 150px;
+    font-weight: 200;
+    color: rgb(43, 11, 184);
+    text-transform: capitalize;
+    font-family: 'Ceviche One', sans-serif;
+    border: 10px dashed rgb(246, 255, 0);
+  }
+  
+  .didILetter {
+    font-size: 100px;
+    font-weight: 700;
+    color: aqua;
+    text-transform: lowercase;
+    font-family: 'Raleway Dots', sans-serif;
+    
+    font-size: 100px;
+    font-weight: 700;
+    color: aqua;
+    text-transform: lowercase;
+    font-family: 'Raleway Dots', sans-serif;
+    
+    
+  }
+  
+  .didDTwoLetter, .gardeningDLetter {
+    font-size: 150px;
+    font-weight: normal;
+    color: rgb(238, 234, 7);
+    text-transform: none;
+    font-family: 'Raleway Dots', sans-serif;
+    border-right: 5.5px dotted rgb(106, 28, 222);
+  }
+  
+  /* THE word */
+  
+  .theTLetter {
+    color: rgb(195, 147, 13);
+    font-family: 'Piazolla', sans-serif;
+  }
+  
+  .theHLetter {
+    font-weight: 700;
+    font-size: 200px;
+    font-family: 'Raleway Dots', sans-serif;
+    color: hsl(0, 92%, 48%);
+    border-left: 10px solid hsl(193, 87%, 31%);
+  }
+  
+  .theELetter {
+    color: rgb(237, 69, 7);
+    text-transform: none;
+    font-family: 'Ceviche One', sans-serif;
+  }
+  
+  .theTLetter,  .theELetter{
+    font-size: 100px;
+    font-weight: normal;
+    text-transform: none;
+    border-right: 20px solid rgb(188, 153, 11);
+  }
+  
+  
+  
+  
+  
+  /* FRONT-END word */
+  
+  .frontendFLetter {
+    color: hsl(0, 92%, 48%);
+    font-size: 200px;
+    font-family: "Bitcount Prop Single", system-ui;
+    border-bottom-style: groove;
+  }
+  
+  .frontendRLetter{
+    color: hsl(279, 98%, 46%);
+  }
+  
+  .frontendRLetter, .frontendOLetter, .frontendNLetter, .frontendNLetter, .frontendTLetter, .hyphen {
+    text-transform: uppercase;
+    font-size: 150px;
+    font-family: "Bitcount Grid Double", system-ui; 
+    
+  }
+  
+  .frontendOLetter {
+    text-decoration: overline;
+    color: rgb(243, 216, 9);  
+  }
+  
+  .frontendNLetter {
+    font-size: 100px;
+    text-decoration: underline;
+    color: hsl(3, 87%, 31%);
+  }
+  
+  .frontendTLetter {
+    font-size: 50px;
+    color: hsl(195, 96%, 47%);
+    border-bottom-style:inset
+  }
+  /* below needs color variation or font size variation */
+  .frontendELetter, .frontendNTwoLetter,.frontendDLetter {
+    text-decoration: line-through;
+    font-size: 150px;
+    font-family: "Micro 5 Charted", sans-serif;
+  }
+  
+  .frontendELetter{
+    color: rgb(246, 46, 2);
+  }
+  
+  .frontendNTwoLetter {
+    color: hsl(231, 92%, 48%);
+    border-left: 20px dashed yellowgreen;
+  }
+  
+  .frontendDLetter {
+    font-weight: 700;
+    text-transform: lowercase;
+    font-size: 100px;
+    color: hsl(90, 100%, 0%);
+  }
+  
+  /* DEVELOPER word */
+  
+  .developerDLetter {
+    font-weight: 700;
+    font-size: 75px;
+    color: rgb(152, 31, 4);
+    text-transform: uppercase;
+    font-family: "Micro 5 Charted", sans-serif;
+    border: thick double hsl(9, 87%, 50%) 
+    
+  }
+  .developerELetter {
+    color: hsl(0, 92%, 48%);
+    font-size: 73px;
+    font-weight: 200;
+    font-family: "Bitcount Prop Single", system-ui;
+    border-top: 10.5px dashed red;
+    border-bottom: 10px dashed red;
+  }
+  .developerVLetter {
+    color: rgb(238, 234, 7);
+    font-size: 100px;
+    font-weight: bolder;
+    font-family: "Bitcount Prop Single", system-ui;
+    border-bottom-left-radius: 50%;
+    border: rgb(137, 102, 5) 10px double;
+    background-clip: content-box;
+    
+  }
+  .developerETwoLetter, .developerLLetter, .developerOLetter {
+    font-size: 100px;
+    font-weight: normal;
+    font-family: "Micro 5 Charted", sans-serif;
+    border-bottom-left-radius: 50%; border: black 10px double;
+    background-clip: content-box;
+  }
+  
+  .developerPLetter, .developerEThreeLetter, .developerRLetter{
+    font-size: 75px;
+    font-weight: bolder;
+    font-family: "Bitcount Prop Single", system-ui;
+    
+    
+  }
+  
+  .developerLLetter {
+    font-size: 100px;
+    text-transform: uppercase;
+    border: 50px rgb(42, 26, 77);
+    
+    
+    
+  }
+  .developerOLetter {
+    color: hsl(195, 88%, 48%);
+    
+    
+  }
+  .developerPLetter {
+    border-right: 20px dashed hsl(279, 54%, 79%);
+    border-top: 5px solid hsl(279, 59%, 70%);
+    border-color: rgb(144, 7, 7) rgb(144, 7, 7) green transparent;
+  }
+  .developerEThreeLetter {
+    border-top: 5px dashed hsl(229, 82%, 33%);
+    border-right: 10px solid hsl(59, 91%, 39%);
+  }
+  .developerRLetter {
+    color: rgb(3, 69, 107);
+    font-size: 50px;
+    text-decoration-line: overline;
+    border-top: 5.5px dashed hsl(192, 93%, 32%);
+    border-right: 5.5px solid hsl(0, 95%, 39%);
+    border-bottom: 5.5px dashed hsl(192, 93%, 32%);
+    
+  }
+  
+  /* TAKE word */
+  
+  .takeTLetter{
+    color: hsl(59, 91%, 51%);
+    font-size: 75px;
+    font-family: "Micro 5 Charted", sans-serif;
+    
+  }
+  
+  .takeALetter, .takeKLetter {
+    font-size: 72px;
+    font-weight: lighter;
+    color: rgb(248, 19, 7);
+    text-transform: none;
+    text-decoration: overline 10.5px hsl(0, 93%, 46%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-right: 50px dotted rgb(106, 28, 222);
+  }
+  
+  .takeALetter {
+    font-size: 72px;
+    font-weight: normal;
+    color: rgb(19, 20, 33);
+    text-transform: none;
+    font-family: "Bitcount Grid Double", system-ui; 
+  }
+  .takeKLetter {
+    text-decoration: underline 2.5px hsl(12, 97%, 48%);
+    border: 20px dashed yellowgreen;
+  }
+  .takeELetter {
+    font-size: 72px;
+    font-weight: lighter;
+    color: rgb(248, 224, 7);
+    text-transform: none;
+    text-decoration: overline 10.5px hsl(12, 97%, 48%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-right: 50px dotted rgb(106, 28, 222);
+  }
+  
+  /* UP word */
+  
+  .upULetter {
+    font-size: 72px;
+    font-weight: normal;
+    color: rgb(230, 46, 5);
+    text-transform: bold;
+    text-decoration: underline 10.5px hsl(12, 97%, 48%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-right: 50px dotted rgb(106, 28, 222);
+  }
+  .upPLetter {
+    font-size: 72px;
+    text-transform: uppercase;
+    font-weight: lighter;
+    color: rgb(248, 224, 7);
+    text-transform: none;
+    text-decoration: underline 5px hsl(12, 97%, 48%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-right: 50px dotted rgb(106, 28, 222);
+  }
+  
+  /* GARDENING word */
+  .gardeningGLetter{
+    text-transform: uppercase;
+    font-size: 150px;
+    font-family: "Bitcount Grid Double", system-ui; 
+    color: hsl(274, 96%, 46%);
+  }
+  
+  .gardeningALetter, .gardeningRLetter {
+    font-size: 150px;
+    text-transform: capitalize;
+    font-family: 'Ceviche One', sans-serif;
+  }
+  .gardeningALetter {
+    font-weight: normal;
+    text-decoration: underline hsl(56, 82%, 33%);
+    font-size: 100px;
+    color: hsl(296, 85%, 29%);
+    border-top: 15.5px dotted hsl(65, 92%, 48%)
+    
+  }
+  .gardeningRLetter {
+    
+    text-decoration: line-through 100px hsl(192, 93%, 32%);
+    text-decoration: overline 5.5px hsl(59, 91%, 39%);
+    color: hsl(126, 98%, 25%);
+  }
+  .gardeningDLetter {
+    font-size: 150px;
+    color: hsl(117, 97%, 47%);
+    font-weight: 100px;
+    text-decoration: line-through 5.5px rgb(85, 171, 5);
+    
+  }
+  .gardeningELetter {
+    color: hsl(3, 87%, 31%);
+    font-size: 100px;
+    text-decoration: overline 5px dotted hsl(56, 96%, 44%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    
+  }
+  .gardeningNLetter {
+    color: hsl(111, 96%, 27%);
+    font-size: 50px;
+    text-decoration: underline 5px dotted hsl(56, 96%, 44%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-bottom: 10px dashed hsl(117, 96%, 22%);
+    border-top: 20px dashed hsl(117, 96%, 22%);
+    
+  }
+  .gardeningILetter, .gardeningGTwoLetter {
+    font-size: 50px;
+    color: hsl(15, 93%, 42%);
+    font-family: "Micro 5 Charted", sans-serif;
+    border-left:10px solid hsl(56, 84%, 23%) ;
+    border-bottom:10.5px solid hsl(56, 84%, 23%) ;
+    
+    
+  }
+  .gardeningNTwoLetter {
+    color: hsl(111, 96%, 27%);
+    font-size: 50px;
+    text-decoration: underline 5px dotted hsl(56, 96%, 44%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-top: 10.5px dotted hsl(117, 96%, 22%);
+    border-bottom: 40px dotted hsl(117, 96%, 22%);
+  }
+  .gardeningGTwoLetter {
+    font-size: 72px;
+    color: rgb(32, 7, 226);
+    text-transform: uppercase;
+    text-decoration: line-through 2.5px dotted hsl;
+    
+  }
+  
+  /* BECAUSE word */
+  .becauseBLetter{
+    color: hsl(231, 92%, 48%);
+    font-weight: bolder;
+    text-decoration: underline hsl(0, 87%, 50%);
+    font-size: 100px;
+    font-family: 'Raleway Dots', sans-serif;text-transform: uppercase;
+    
+  }
+  .becauseELetter, .becauseCLetter, .becauseALetter, .becauseULetter,  .becauseETwoLetter {
+    
+    font-size: 73px;
+    font-family: 'Ceviche One', sans-serif;
+  }
+  .becauseELetter {
+    color: hsl(117, 96%, 22%);
+    text-transform: uppercase;
+    font-size: 80px;
+    font-family: "Micro 5 Charted", sans-serif;
+    border-top: 10px dotted hsl(111, 96%, 27%);
+    border-left: 20px dashed hsl(92, 86%, 23%);
+    border-bottom: 10px dotted hsl(92, 86%, 23%);
+    font-style: oblique;
+  }
+  .becauseCLetter {
+    color: rgb(238, 234, 7);
+    font-family: "Bitcount Prop Single", system-ui;
+    border: rgb(168, 38, 5) 10px double;
+    background-clip: content-box;
+  }
+  .becauseALetter {
+    font-weight: bolder;
+    text-decoration: underline 5px dashed hsl(46, 87%, 50%);
+    border-top: 10px dashed hsl(0, 95%, 39%);
+    border-right: 10px solid hsl(0, 87%, 50%);
+  }
+  .becauseULetter {
+    color: hsl(261, 83%, 57%);
+    text-transform: uppercase;
+    font-style: italic;
+    font-size: 50px;
+    font-weight: normal;
+    font-family: "Bitcount Grid Double", system-ui; 
+    text-decoration: line-through hsl(234, 79%, 70%);
+    border: 10px dotted hsl(92, 86%, 23%);
+    
+    
+  }
+  .becauseSLetter {
+    color: hsl(5, 90%, 36%);
+    text-transform: lowercase;
+    font-style: oblique;
+    font-size: 50px;
+    font-weight: normal;
+    font-family: "Bitcount Grid Double", system-ui; 
+    text-decoration: line-through 1.5px dotted hsl(234, 79%, 70%);
+    border: 10px dotted hsl(92, 86%, 23%);
+    
+    
+  }
+  .becauseETwoLetter {
+    font-weight: bolder;
+    font-style: italic;
+    text-decoration: none;
+    color: hsl(245, 67%, 81%);
+    font-family: 'Raleway Dots', sans-serif;text-transform: uppercase;
+    border-bottom: 10px dotted hsl(0, 92%, 48%);
+    border-top: 5.5px dotted hsl(0, 92%, 48%);
+  }
+  
+  /* THEY word */
+  .theyTLetter{
+    color: hsl(12, 98%, 46%);
+    text-decoration: line-through 5px dashed hsl(0, 97%, 46%);
+    font-size: 150px;
+    font-weight: bold;
+    font-family: 'Raleway Dots', sans-serif;
+    border-bottom: 10px dotted rgb(219, 222, 28);
+    
+  }
+  
+  .theyHLetter, .theyELetter, .theyYLetter {
+    font-size: 150px;
+    font-weight: normal;
+    font-family: 'Raleway Dots', sans-serif;
+    border-right: 20px dotted rgb(106, 28, 222);
+  }
+  .theyHLetter {
+    color: rgb(195, 147, 13);
+    font-size: 75px;
+    font-weight: bolder;
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-right: 20px dotted rgb(106, 28, 222);
+  }
+  .theyELetter {
+    color: hsl(274, 96%, 46%);
+    font-size: 150px;
+    font-style: italic;
+    font-weight: normal;
+    text-decoration: underline 10px hsl(46, 90%, 32%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-right: 20px dotted rgb(229, 174, 8);
+  }
+  .theyYLetter {
+    font-style: italic;
+    color: rgb(238, 234, 7);
+    text-decoration: line-through 10px hsl(260, 46%, 45%);
+  }
+  
+  /* WANTED word */
+  /* .wantedWLetter{
+    text-transform: uppercase;
+    } */
+    
+    .wantedWLetter, .wantedALetter, .wantedNLetter {
+      font-style: italic;
+      text-transform: lowercase;
+      font-size: 80px;
+      font-family: "Bitcount Grid Double", system-ui; 
+      font-weight: normal;
+      border-bottom-left-radius: 50%; border: rgb(119, 132, 9) 10px double;
+      background-clip: content-box;
+      
+      
+      
+    }
+    .wantedALetter {
+      text-decoration: line-through 10px solid hsl(10, 75%, 69%);
+      color: rgba(214, 90, 86, 0.763);
+      text-transform: uppercase;
+    }
+    .wantedNLetter {
+      color: hsl(243, 95%, 47%);
+      font-size: 100px;
+      text-decoration: line-through 1.5px hsl(0, 95%, 39%);
+      border-top: 5px dashed hsla(192, 93%, 32%, 0.212);
+      border-bottom: 5px dashed hsl(192, 93%, 32%);
+      border-left: 50px dotted hsl(192, 93%, 32%);
+    }
+    .wantedTLetter, .wantedELetter, .wantedDLetter {
+      font-style: italic;
+      font-size: 75px;
+      font-weight: lighter;
+      font-family: "Bitcount Grid Double", system-ui; 
+      border-top: 5px dotted hsl(49, 49%, 48%);
+      border-bottom: 5px dotted hsl(49, 94%, 48%);
+      border-left: 15px dashed hsl(192, 93%, 32%);
+    }
+    
+  }
+  .wantedELetter {
+  }
+  .wantedDLetter {
+  }
+  
+  /* TO word */
+  
+  .toTLetter, .toOLetter {
+    font-size: 72px;
+    font-weight: lighter;
+    color: rgb(248, 224, 7);
+    text-transform: none;
+    text-decoration: overline 10.5px hsl(269, 63%, 76%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-right: 50px dotted rgb(106, 28, 222);
+  }
+  .toOLetter {
+  }
+  
+  /* IMPROVE word */
+  
+  .improveILetter {
+    font-size: 100px;
+    color: hsl(0, 87%, 50%);
+    text-transform: capitalize;
+    text-decoration: underline;
+    font-family: "Bitcount Grid Double", system-ui; 
+
+    
+  }
+  .improveMLetter {
+    color: hsl(0, 92%, 48%);
+    font-size: 75px;
+    font-family: "Bitcount Prop Single", system-ui;
+    border-bottom-style: groove;
+    border: 20px dashed hsl(92, 86%, 23%);
+  }
+  .improvePLetter, .improveOLetter, .improveELetter {
+    font-size: 100px;
+    font-weight: 700;
+    color: aqua;
+    text-transform: lowercase;
+    font-family: 'Raleway Dots', sans-serif;
+    border-top: 15px dotted hsl(0, 95%, 39%);
+    border-bottom: 15px dotted hsl(0, 95%, 39%);
+    
+    
+  }
+.improveRLetter {
+  color: rgb(188, 153, 11);
+  font-size: 150px;
+  font-family: "Bitcount Grid Double", system-ui; 
+
+  }
+.improveOLetter {
+  color: hsl(3, 95%, 50%);
+    font-family: "Bitcount Grid Double", system-ui; 
+
+
+}
+.improveVLetter {
+  color: hsl(260, 46%, 45%);
+  font-style: italic;
+  font-size: 100px;
+  font-family: 'Ceviche One', sans-serif;
+  text-decoration: none 10px hsl(49, 49%, 48%);
+  border-left: 10px dashed hsl(46, 87%, 50%);
+
+}
+.improveELetter {
+  font-style: italic;
+  font-size: 60px;
+}
+
+/* THEIR word */
+
+.theirTLetter, .theirHLetter, .theirELetter, .theirRLetter {
+  font-size: 100px;
+  font-style: italic;
+  font-weight: bold;
+  color: rgb(229, 65, 5);
+  text-decoration: none;
+  text-transform: uppercase;
+  font-family: 'Raleway Dots', sans-serif;
+}
+.theirHLetter {
+  font-size: 75px;
+  font-weight: bolder;
+  color: hsl(111, 96%, 27%);
+  text-decoration: underline;
+  text-transform: lowercase;
+  font-family: 'Raleway Dots', sans-serif;
+}
+.theirELetter {
+    font-size: 100px;
+    font-weight: normal;
+    font-family: "Micro 5 Charted", sans-serif;
+    border-bottom-left-radius: 50%; border: rgb(235, 4, 4) 10px double;
+    background-clip: content-box;
+  }
+  .theirILetter {
+    text-decoration: overline 5.5px dashed hsl(8, 92%, 48%);
+    font-weight: normal;
+    font-size: 75px;
+    color: hsl(229, 82%, 33%);
+    font-family: "Bitcount Prop Single", system-ui;
+
+  }
+  .theirRLetter {
+    color: hsl(274, 96%, 46%);
+    font-size: 50px;
+    font-weight: bolder;
+    text-decoration: underline 20px dashed hsl(9, 98%, 32%);
+    border-bottom-left-radius: 50%; border: rgb(235, 4, 4) 10px double;
+    background-clip: content-box;
+}
+
+/* ROOT word */
+
+.rootRLetter, .rootOLetter, .rootOTwoLetter, .rootTLetter {
+  color: hsl(0, 92%, 48%);
+    font-size: 100px;
+    font-family: "Bitcount Prop Single", system-ui;
+    border-bottom-style: groove;
+}
+
+.rootRLetter{
+  color: hsl(264, 47%, 33%);
+}
+.rootOLetter {
+  font-size: 150px;
+  text-decoration: line-through dotted 10px hsl(3, 87%, 31%);
+  font-weight: bold;
+  color: hsl(229, 96%, 27%);
+}
+.rootOTwoLetter {
+  text-decoration: underline 20px dotted hsl(231, 92%, 48%);
+}
+.rootTLetter {
+  color: hsl(117, 96%, 22%);
+}
+
+/* SKILLS word */
+
+.skillsSLetter, .skillsKLetter {
+  font-size: 75px;
+    font-weight: 150;
+    text-transform: capitalize;
+    font-family: 'Ceviche One', sans-serif;
+    border-top: 5.5px dotted rgb(6, 34, 219);
+    border-bottom: 10px solid hsl(192, 93%, 32%);
+  }
+  .skillsKLetter {
+  color: rgb(43, 11, 184);
+  
+  
+}
+.skillsILetter {
+font-size: 75px;
+text-transform: lowercase;
+text-decoration: underline;
+font-family: "Bitcount Grid Single", system-ui; 
+border-right: 10px dashed hsl(235, 71%, 71%);
+border-left: 20px dashed hsl(235, 71%, 71%);
+border-top: 5px solid hsl(235, 71%, 66%);
+border-bottom: 5px solid hsl(235, 71%, 66%);
+
+
+
+}
+.skillsLLetter {
+  color: hsl(229, 82%, 33%);
+  font-size: 200px;
+  text-transform: lowercase;
+  font-family: "Bitcount Grid Double", system-ui; 
+  border-left: 20px dashed hsl(33, 92%, 42%);
+  border-right: 20px solid hsl(33, 92%, 42%);
+}
+.skillsLTwoLetter {
+  color: hsl(278, 94%, 36%);
+  font-size: 200px;
+  font-style: italic;
+  text-transform: capitalize;
+  font-family: "Bitcount Grid Double", system-ui; 
+  border-right: 30px dashed rgb(215, 30, 5);
+  border-top: 10px solid rgb(215, 30, 5);
+  border-bottom: 10px solid hsl(235, 71%, 66%);
+}
+.skillsSTwoLetter {
+  color: hsl(263, 82%, 33%);
+  font-size: 150px;
+  text-transform: lowercase;
+  font-family: "Micro 5 Charted", sans-serif;
+  border-right: 20px dotted hsl(40, 75%, 69%);
+  border-top: 10px solid hsl(235, 71%, 66%);
+  border-bottom: 10px dotted hsl(235, 71%, 66%);
+  
+  
+  
+}
+
+/* SYMBOLS */
+
+.hyphen, .exclamation-mark {
+  color: hsl(8, 93%, 33%);
+  font-size: 200px;
+  text-transform: uppercase;
+  /* font-family: "Micro 5 Charted", sans-serif; */
+  border-right: 20px dotted hsl(10, 75%, 69%);
+  border-top: 5px solid hsl(235, 71%, 66%);
+  border-bottom: 10px dotted hsl(235, 71%, 66%);
+  
+}
+.exclamation-mark {
+  font-size: 200px;
+}
+.question-mark {
+  font-size: 25px;
+    font-weight: normal;
+    color: rgb(242, 30, 6);
+    text-transform: none;
+    text-decoration: overline 10.5px hsl(12, 97%, 48%);
+    font-family: "Bitcount Grid Double", system-ui; 
+    border-right: 50px dotted rgb(147, 99, 219);
+    border-top: 50px dashed rgb(140, 97, 205);
+}
+
+
+/* You can group the letter selectors by the common styles: */
+
+/* .hyphen, .exclamation-mark, .question-mark{
+color: hsl(279, 54%, 79%);
+} */
+
+/* You can also add classes to target a group of HTML elements to apply the same set of styles:
+*/
+
+
+/* 
+.yellow-green-letter{
+}  
+*/
